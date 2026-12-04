@@ -1,5 +1,3 @@
-# SCS* Pruner (`scs-pruner`) Wiki
-
 Welcome to the wiki for **Shadowed in Vector Space** (`scs-pruner` v2.0) — zero-label detection and resolution of stale version collisions in RAG pipelines.
 
 - **Main Repository:** https://github.com/soham2710/scs-rag-collision-pruner
